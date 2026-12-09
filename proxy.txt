@@ -6,3 +6,6 @@ payload:
   # linkedin
   - '+.linkedin.com'
   - '+.licdn.com'
+
+  # Copilot
+  - '+.substrate.office.com'
