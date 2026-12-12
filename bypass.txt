@@ -11,6 +11,7 @@ payload:
   - '+.dl.delivery.mp.microsoft.com'
   - '+.client.wns.windows.com'
   - '+.nav-edge.smartscreen.microsoft.com'
+  - '+.dotnet.microsoft.com'
 
 #--- Apple 服务直连 ---
   - '+.mzstatic.com'
