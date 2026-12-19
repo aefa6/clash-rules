@@ -51,3 +51,4 @@ payload:
   - '+.speedtest.net'
   - '+.ookla.com'
   - '+.iosgods.com'
+  - '+.dell.com'
