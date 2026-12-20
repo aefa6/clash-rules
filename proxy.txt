@@ -11,3 +11,4 @@ payload:
   - '+.substrate.office.com'
   - '+.webshell.suite.office.com'
   - '+.copilot.cloud.microsoft'
+  - '+.login.microsoftonline.com'
