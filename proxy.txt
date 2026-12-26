@@ -57,3 +57,29 @@ payload:
   - '+.sentry.io'
   - '+.stripe.com'
   - '+.turn.livekit.cloud'
+  
+  # Copilot / Core
+  - '+.copilot-reports.github.com'
+  - '+.copilot-telemetry.githubusercontent.com'
+  - '+.copilot.com'
+  - '+.githubcopilot.com'
+
+  # Copilot / Realtime
+  - '+.production-copilot-host-austriaeast.webpubsub.azure.com'
+  - '+.production-copilot-host-centralus-02.webpubsub.azure.com'
+  - '+.production-copilot-host-centralus.webpubsub.azure.com'
+  - '+.production-copilot-host-eastasia.webpubsub.azure.com'
+  - '+.production-copilot-host-westus.webpubsub.azure.com'
+  - '+.production-copilot-host-westus3.webpubsub.azure.com'
+  - '+.production-copilot-host.webpubsub.azure.com'
+
+  # Copilot / Third-Party
+  - '+.copilot-proxy.githubusercontent.com'
+  - '+.copilot-telemetry-service.githubusercontent.com'
+  - '+.copilot-workspace.githubnext.com'
+  - '+.copilotprodattachments.blob.core.windows.net'
+  - '+.default.exp-tas.com'
+  - '+.origin-tracker.githubusercontent.com'
+
+  # Copilot / Discovered
+  - '+.copilot-stg.com'
