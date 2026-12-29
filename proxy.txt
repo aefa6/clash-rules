@@ -7,6 +7,9 @@ payload:
   - '+.linkedin.com'
   - '+.licdn.com'
 
+  # multcloud
+  - '+.multcloud.com'
+  
   # Copilot
   - '+.substrate.office.com'
   - '+.webshell.suite.office.com'
