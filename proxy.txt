@@ -13,6 +13,8 @@ payload:
   # google
   - '+.gstatic.com'
   - '+.googleapis.com'
+  - '+.recaptcha.net'
+  - '+.googleusercontent.com'
   
   # Copilot
   - '+.substrate.office.com'
