@@ -10,6 +10,10 @@ payload:
   # multcloud
   - '+.multcloud.com'
   
+  # google
+  - '+.gstatic.com'
+  - '+.googleapis.com'
+  
   # Copilot
   - '+.substrate.office.com'
   - '+.webshell.suite.office.com'
