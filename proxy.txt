@@ -16,64 +16,76 @@ payload:
   - '+.recaptcha.net'
   - '+.googleusercontent.com'
   
-# Copilot
+# =========================
+# Microsoft Copilot / 入口与核心
+# =========================
+  - '+.copilot.microsoft.com'
+  - '+.copilot.cloud.microsoft'
+  - '+.cloud.microsoft'
+  - '+.copilot-stg.com'
+
+# =========================
+# Microsoft 365 / Office / 身份认证与基础依赖
+# =========================
   - '+.substrate.office.com'
   - '+.webshell.suite.office.com'
-  - '+.copilot.cloud.microsoft'
+  - '+.odc.officeapps.live.com'
+  - '+.office.com'
+  - '+.office.net'
+  - '+.office365.com'
+  - '+.microsoft365.com'
+  - '+.graph.microsoft.com'
+  - '+.login.live.com'
+  - '+.login.microsoftonline.com'
+  - '+.login.microsoft.com'
+  - '+.msauth.net'
+  - '+.msftauth.net'
+  - '+.windows.net'
+
+# =========================
+# Bing / MSN / Copilot 搜索与内容
+# =========================
   - '+.api.msn.com'
-  - '+.api.statsig.com'
   - '+.assets.msn.com'
-  - '+.browser-intake-datadoghq.com'
-  - '+.chat.openai.com.cdn.cloudflare.net'
-  - '+.copilot.microsoft.com'
   - '+.gateway.bingviz.microsoft.net'
   - '+.gateway.bingviz.microsoftapp.net'
-  - '+.in.appcenter.ms'
-  - '+.location.microsoft.com'
-  - '+.odc.officeapps.live.com'
+  - '+.r.bing.com'
+  - '+.services.bingapis.com'
+  - '+.bingapis.com'
+  - '+.sydney.bing.com'
+  - '+.www.bing.com'
+  - '+.edgeservices.bing.com'
+  - '+.bing-shopping.microsoft-falcon.io'
+
+# =========================
+# OpenAI / ChatGPT 依赖
+# =========================
+  - '+.chat.openai.com.cdn.cloudflare.net'
   - '+.openai-api.arkoselabs.com'
   - '+.openaicomproductionae4b.blob.core.windows.net'
   - '+.production-openaicom-storage.azureedge.net'
-  - '+.r.bing.com'
-  - '+.self.events.data.microsoft.com'
-  - '+.services.bingapis.com'
-  - '+.static.cloudflareinsights.com'
-  - '+.sydney.bing.com'
-  - '+.www.bing.com'
-  - '+.algolia.net'
-  - '+.api.microsoftapp.net'
-  - '+.auth0.com'
-  - '+.bing-shopping.microsoft-falcon.io'
-  - '+.challenges.cloudflare.com'
   - '+.chatgpt.com'
   - '+.chatgpt.livekit.cloud'
   - '+.client-api.arkoselabs.com'
-  - '+.edgeservices.bing.com'
-  - '+.events.statsigapi.net'
-  - '+.featuregates.org'
   - '+.host.livekit.cloud'
-  - '+.identrust.com'
-  - '+.intercom.io'
-  - '+.intercomcdn.com'
-  - '+.launchdarkly.com'
+  - '+.turn.livekit.cloud'
   - '+.oaistatic.com'
   - '+.oaiusercontent.com'
-  - '+.observeit.net'
   - '+.openai.com'
   - '+.openaiapi-site.azureedge.net'
   - '+.openaicom.imgix.net'
-  - '+.segment.io'
-  - '+.sentry.io'
-  - '+.stripe.com'
-  - '+.turn.livekit.cloud'
-  
-  # Copilot / Core
+
+# =========================
+# GitHub Copilot / Core
+# =========================
   - '+.copilot-reports.github.com'
   - '+.copilot-telemetry.githubusercontent.com'
   - '+.copilot.com'
   - '+.githubcopilot.com'
 
-  # Copilot / Realtime
+# =========================
+# GitHub Copilot / Realtime
+# =========================
   - '+.production-copilot-host-austriaeast.webpubsub.azure.com'
   - '+.production-copilot-host-centralus-02.webpubsub.azure.com'
   - '+.production-copilot-host-centralus.webpubsub.azure.com'
@@ -82,7 +94,9 @@ payload:
   - '+.production-copilot-host-westus3.webpubsub.azure.com'
   - '+.production-copilot-host.webpubsub.azure.com'
 
-  # Copilot / Third-Party
+# =========================
+# GitHub Copilot / 代理、遥测、附件与第三方依赖
+# =========================
   - '+.copilot-proxy.githubusercontent.com'
   - '+.copilot-telemetry-service.githubusercontent.com'
   - '+.copilot-workspace.githubnext.com'
@@ -90,19 +104,30 @@ payload:
   - '+.default.exp-tas.com'
   - '+.origin-tracker.githubusercontent.com'
 
-  # Copilot / Discovered
-  - '+.copilot-stg.com'
+# =========================
+# 第三方通用基础设施 / 监控 / 安全 / 支付 / 支持
+# =========================
+  - '+.algolia.net'
+  - '+.api.statsig.com'
+  - '+.browser-intake-datadoghq.com'
+  - '+.auth0.com'
+  - '+.challenges.cloudflare.com'
+  - '+.events.statsigapi.net'
+  - '+.featuregates.org'
+  - '+.identrust.com'
+  - '+.intercom.io'
+  - '+.intercomcdn.com'
+  - '+.launchdarkly.com'
+  - '+.observeit.net'
+  - '+.segment.io'
+  - '+.sentry.io'
+  - '+.static.cloudflareinsights.com'
+  - '+.stripe.com'
 
-  # Added from confirmed rules
-  - '+.cloud.microsoft'
-  - '+.bingapis.com'
-  - '+.microsoft365.com'
-  - '+.office.com'
-  - '+.office.net'
-  - '+.office365.com'
-  - '+.graph.microsoft.com'
-  - '+.login.live.com'
-  - '+.login.microsoftonline.com'
-  - '+.msauth.net'
-  - '+.msftauth.net'
-  - '+.windows.net'
+# =========================
+# Microsoft 通用服务 / 遥测 / 位置 / AppCenter
+# =========================
+  - '+.location.microsoft.com'
+  - '+.self.events.data.microsoft.com'
+  - '+.in.appcenter.ms'
+  - '+.api.microsoftapp.net'
