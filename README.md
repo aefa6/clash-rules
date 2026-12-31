@@ -27,21 +27,21 @@
 
 | 规则文件 | 分流策略 | 主要用途 |
 |---|---|---|
-| `bypass.yaml` | DIRECT | 国内访问良好或需要直连的特定服务 |
-| `proxy.yaml` | PROXY | AI 服务、海外平台及其他需要代理的服务 |
+| `bypass.txt` | DIRECT | 国内访问良好或需要直连的特定服务 |
+| `proxy.txt` | PROXY | AI 服务、海外平台及其他需要代理的服务 |
 
 ### 🌐 jsDelivr CDN
 
-**直连规则（bypass.yaml）**
+**直连规则（bypass.txt）**
 
 ```text
-https://cdn.jsdelivr.net/gh/aefa6/clash-rules@main/bypass.yaml
+https://cdn.jsdelivr.net/gh/aefa6/clash-rules@main/bypass.txt
 ```
 
-**代理规则（proxy.yaml）**
+**代理规则（proxy.txt）**
 
 ```text
-https://cdn.jsdelivr.net/gh/aefa6/clash-rules@main/proxy.yaml
+https://cdn.jsdelivr.net/gh/aefa6/clash-rules@main/proxy.txt
 ```
 
 ### 🌐 GitHub Raw
@@ -49,20 +49,18 @@ https://cdn.jsdelivr.net/gh/aefa6/clash-rules@main/proxy.yaml
 **直连规则**
 
 ```text
-https://raw.githubusercontent.com/aefa6/clash-rules/main/bypass.yaml
+https://raw.githubusercontent.com/aefa6/clash-rules/main/bypass.txt
 ```
 
 **代理规则**
 
 ```text
-https://raw.githubusercontent.com/aefa6/clash-rules/main/proxy.yaml
+https://raw.githubusercontent.com/aefa6/clash-rules/main/proxy.txt
 ```
-
-> 以上订阅地址要求仓库中存在对应的 YAML 文件。
 
 ## 📋 规则内容
 
-### 🟢 bypass.yaml：直连规则
+### 🟢 bypass.txt：直连规则
 
 针对无需代理、直连访问效果更好的特定服务。
 
@@ -74,7 +72,7 @@ https://raw.githubusercontent.com/aefa6/clash-rules/main/proxy.yaml
 
 通过独立直连规则，减少不必要的代理流量。
 
-### 🔵 proxy.yaml：代理规则
+### 🔵 proxy.txt：代理规则
 
 针对需要代理访问或需要独立分流的特定服务。
 
@@ -101,7 +99,9 @@ https://raw.githubusercontent.com/aefa6/clash-rules/main/proxy.yaml
 
 ### OpenClash / Mihomo 配置示例
 
-在配置文件中添加规则提供者：
+虽然规则文件使用 `.txt` 扩展名，但内部采用 YAML `payload` 格式，因此需要指定 `format: yaml`。
+
+在配置文件中添加：
 
 ```yaml
 rule-providers:
@@ -109,7 +109,7 @@ rule-providers:
     type: http
     behavior: domain
     format: yaml
-    url: "https://cdn.jsdelivr.net/gh/aefa6/clash-rules@main/bypass.yaml"
+    url: "https://cdn.jsdelivr.net/gh/aefa6/clash-rules@main/bypass.txt"
     path: ./ruleset/custom_bypass.yaml
     interval: 86400
 
@@ -117,7 +117,7 @@ rule-providers:
     type: http
     behavior: domain
     format: yaml
-    url: "https://cdn.jsdelivr.net/gh/aefa6/clash-rules@main/proxy.yaml"
+    url: "https://cdn.jsdelivr.net/gh/aefa6/clash-rules@main/proxy.txt"
     path: ./ruleset/custom_proxy.yaml
     interval: 86400
 ```
@@ -148,7 +148,7 @@ rules:
 
 ## 📝 规则格式
 
-本项目使用 Mihomo 兼容的 YAML 域名规则集格式。
+本项目使用 Mihomo 兼容的 YAML 域名规则集格式，文件扩展名为 `.txt`。
 
 示例：
 
@@ -173,11 +173,7 @@ payload:
 
 示例配置中：
 
-```yaml
-interval: 86400
-```
-
-表示客户端每 **24 小时**检查一次规则更新。
+*24 小时**检查一次规则更新。
 
 使用 jsDelivr CDN 时，更新可能受到缓存影响。
 
@@ -205,7 +201,7 @@ interval: 86400
 ## ⚠️ 注意事项
 
 - 本项目仅提供补充规则，不包含完整的分流配置。
-- 建议搭配 [Loyalsoldier/clash-rules](https://github.com/Loyalsoldier/clash-rules) 等成熟规则集使用。
+- 建议搭配 https://github.com/Loyalsoldier/clash-rules 等成熟规则集使用。
 - 不同地区、运营商及网络环境可能需要不同的分流策略。
 - 部分域名可能同时服务于多个产品，使用前请评估影响范围。
 - 规则不保证服务可用性，也不负责解决代理节点、账号或网络环境问题。
