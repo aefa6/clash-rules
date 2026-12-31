@@ -16,7 +16,7 @@ payload:
   - '+.recaptcha.net'
   - '+.googleusercontent.com'
   
-  # Copilot
+# Copilot
   - '+.substrate.office.com'
   - '+.webshell.suite.office.com'
   - '+.copilot.cloud.microsoft'
@@ -92,3 +92,17 @@ payload:
 
   # Copilot / Discovered
   - '+.copilot-stg.com'
+
+  # Added from confirmed rules
+  - '+.cloud.microsoft'
+  - '+.bingapis.com'
+  - '+.microsoft365.com'
+  - '+.office.com'
+  - '+.office.net'
+  - '+.office365.com'
+  - '+.graph.microsoft.com'
+  - '+.login.live.com'
+  - '+.login.microsoftonline.com'
+  - '+.msauth.net'
+  - '+.msftauth.net'
+  - '+.windows.net'
