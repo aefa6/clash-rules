@@ -1,32 +1,15 @@
 payload:
-  # hdhive
-  - '+.hdhive.com'
-  - '+.re0.me'
-
-  # linkedin
-  - '+.linkedin.com'
-  - '+.licdn.com'
-
-  # multcloud
-  - '+.multcloud.com'
-  
-  # google
-  - '+.gstatic.com'
-  - '+.googleapis.com'
-  - '+.recaptcha.net'
-  - '+.googleusercontent.com'
-  
-# =========================
-# Microsoft Copilot / 入口与核心
-# =========================
+  # ==========================================
+  # 01. Microsoft Copilot
+  # ==========================================
   - '+.copilot.microsoft.com'
   - '+.copilot.cloud.microsoft'
   - '+.cloud.microsoft'
   - '+.copilot-stg.com'
 
-# =========================
-# Microsoft 365 / Office / 身份认证与基础依赖
-# =========================
+  # ==========================================
+  # 02. Microsoft 365 / Office
+  # ==========================================
   - '+.substrate.office.com'
   - '+.webshell.suite.office.com'
   - '+.odc.officeapps.live.com'
@@ -35,6 +18,10 @@ payload:
   - '+.office365.com'
   - '+.microsoft365.com'
   - '+.graph.microsoft.com'
+
+  # ==========================================
+  # 03. Microsoft 身份认证
+  # ==========================================
   - '+.login.live.com'
   - '+.login.microsoftonline.com'
   - '+.login.microsoft.com'
@@ -42,9 +29,9 @@ payload:
   - '+.msftauth.net'
   - '+.windows.net'
 
-# =========================
-# Bing / MSN / Copilot 搜索与内容
-# =========================
+  # ==========================================
+  # 04. Bing / MSN / Copilot 搜索
+  # ==========================================
   - '+.api.msn.com'
   - '+.assets.msn.com'
   - '+.gateway.bingviz.microsoft.net'
@@ -57,35 +44,43 @@ payload:
   - '+.edgeservices.bing.com'
   - '+.bing-shopping.microsoft-falcon.io'
 
-# =========================
-# OpenAI / ChatGPT 依赖
-# =========================
-  - '+.chat.openai.com.cdn.cloudflare.net'
-  - '+.openai-api.arkoselabs.com'
-  - '+.openaicomproductionae4b.blob.core.windows.net'
-  - '+.production-openaicom-storage.azureedge.net'
+  # ==========================================
+  # 05. Microsoft 通用服务
+  # ==========================================
+  - '+.location.microsoft.com'
+  - '+.self.events.data.microsoft.com'
+  - '+.in.appcenter.ms'
+  - '+.api.microsoftapp.net'
+
+  # ==========================================
+  # 06. OpenAI / ChatGPT
+  # ==========================================
   - '+.chatgpt.com'
-  - '+.chatgpt.livekit.cloud'
-  - '+.client-api.arkoselabs.com'
-  - '+.host.livekit.cloud'
-  - '+.turn.livekit.cloud'
+  - '+.openai.com'
   - '+.oaistatic.com'
   - '+.oaiusercontent.com'
-  - '+.openai.com'
+  - '+.chatgpt.livekit.cloud'
+  - '+.host.livekit.cloud'
+  - '+.turn.livekit.cloud'
+  - '+.chat.openai.com.cdn.cloudflare.net'
+  - '+.openai-api.arkoselabs.com'
+  - '+.client-api.arkoselabs.com'
+  - '+.openaicomproductionae4b.blob.core.windows.net'
+  - '+.production-openaicom-storage.azureedge.net'
   - '+.openaiapi-site.azureedge.net'
   - '+.openaicom.imgix.net'
 
-# =========================
-# GitHub Copilot / Core
-# =========================
-  - '+.copilot-reports.github.com'
-  - '+.copilot-telemetry.githubusercontent.com'
+  # ==========================================
+  # 07. GitHub Copilot / 核心服务
+  # ==========================================
   - '+.copilot.com'
   - '+.githubcopilot.com'
+  - '+.copilot-reports.github.com'
+  - '+.copilot-telemetry.githubusercontent.com'
 
-# =========================
-# GitHub Copilot / Realtime
-# =========================
+  # ==========================================
+  # 08. GitHub Copilot / 实时通信
+  # ==========================================
   - '+.production-copilot-host-austriaeast.webpubsub.azure.com'
   - '+.production-copilot-host-centralus-02.webpubsub.azure.com'
   - '+.production-copilot-host-centralus.webpubsub.azure.com'
@@ -94,9 +89,9 @@ payload:
   - '+.production-copilot-host-westus3.webpubsub.azure.com'
   - '+.production-copilot-host.webpubsub.azure.com'
 
-# =========================
-# GitHub Copilot / 代理、遥测、附件与第三方依赖
-# =========================
+  # ==========================================
+  # 09. GitHub Copilot / 代理与附件
+  # ==========================================
   - '+.copilot-proxy.githubusercontent.com'
   - '+.copilot-telemetry-service.githubusercontent.com'
   - '+.copilot-workspace.githubnext.com'
@@ -104,30 +99,68 @@ payload:
   - '+.default.exp-tas.com'
   - '+.origin-tracker.githubusercontent.com'
 
-# =========================
-# 第三方通用基础设施 / 监控 / 安全 / 支付 / 支持
-# =========================
+  # ==========================================
+  # 10. Google / 基础服务
+  # ==========================================
+  - '+.gstatic.com'
+  - '+.googleapis.com'
+  - '+.recaptcha.net'
+  - '+.googleusercontent.com'
+
+  # ==========================================
+  # 11. Meta / WhatsApp
+  # ==========================================
+  - '+.whatsapp.net'
+  - '+.whatsapp.com'
+  - '+.fbcdn.net'
+
+  # ==========================================
+  # 12. LinkedIn
+  # ==========================================
+  - '+.linkedin.com'
+  - '+.licdn.com'
+
+  # ==========================================
+  # 13. HDHive
+  # ==========================================
+  - '+.hdhive.com'
+  - '+.re0.me'
+
+  # ==========================================
+  # 14. MultCloud
+  # ==========================================
+  - '+.multcloud.com'
+
+  # ==========================================
+  # 15. 第三方基础设施 / 安全与验证
+  # ==========================================
+  - '+.auth0.com'
+  - '+.challenges.cloudflare.com'
+  - '+.identrust.com'
+  - '+.static.cloudflareinsights.com'
+
+  # ==========================================
+  # 16. 第三方监控 / 统计与功能配置
+  # ==========================================
   - '+.algolia.net'
   - '+.api.statsig.com'
   - '+.browser-intake-datadoghq.com'
-  - '+.auth0.com'
-  - '+.challenges.cloudflare.com'
   - '+.events.statsigapi.net'
   - '+.featuregates.org'
-  - '+.identrust.com'
-  - '+.intercom.io'
-  - '+.intercomcdn.com'
   - '+.launchdarkly.com'
   - '+.observeit.net'
   - '+.segment.io'
   - '+.sentry.io'
-  - '+.static.cloudflareinsights.com'
+
+  # ==========================================
+  # 17. 第三方客服 / 支付
+  # ==========================================
+  - '+.intercom.io'
+  - '+.intercomcdn.com'
   - '+.stripe.com'
 
-# =========================
-# Microsoft 通用服务 / 遥测 / 位置 / AppCenter
-# =========================
-  - '+.location.microsoft.com'
-  - '+.self.events.data.microsoft.com'
-  - '+.in.appcenter.ms'
-  - '+.api.microsoftapp.net'
+  # ==========================================
+  # 18. 其他服务
+  # ==========================================
+  - '+.backblaze.com'
+  - '+.benchmark.1e100cdn.net'
