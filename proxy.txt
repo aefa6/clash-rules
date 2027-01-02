@@ -1,54 +1,63 @@
 payload:
   # ==========================================
-  # 01. Microsoft Copilot
+  # 00. 【2027-01-02 新增】Agnes
   # ==========================================
-  - '+.copilot.microsoft.com'
-  - '+.copilot.cloud.microsoft'
+  - '+.agnes-ai.com'
+
+  # ==========================================
+  # 00b. 【2027-01-02 新增】Bloons TD 6 / Ninja Kiwi
+  # ==========================================
+  - '+.ninjakiwi.com'
+  - '+.nkstatic.com'
+  - '+.btd6.com'
+  - '+.bloons.io'
+  - '+.b-cdn.net'
+
+  # ==========================================
+  # 01. Microsoft 全家桶（含 Copilot）
+  # 毛毯条目覆盖 edge/wdcp/smartscreen/teams/arc.msn/trouter 等
+  # 此前这些长尾全靠 geosite 兜着才进代理
+  # ==========================================
+  - '+.microsoft.com'
+  - '+.msn.com'
+  - '+.live.com'
+  - '+.hotmail.com'
+  - '+.outlook.com'
+  - '+.skype.com'
   - '+.cloud.microsoft'
   - '+.copilot-stg.com'
 
   # ==========================================
   # 02. Microsoft 365 / Office
   # ==========================================
-  - '+.substrate.office.com'
-  - '+.webshell.suite.office.com'
-  - '+.odc.officeapps.live.com'
   - '+.office.com'
   - '+.office.net'
   - '+.office365.com'
   - '+.microsoft365.com'
-  - '+.graph.microsoft.com'
 
   # ==========================================
   # 03. Microsoft 身份认证
   # ==========================================
-  - '+.login.live.com'
   - '+.login.microsoftonline.com'
-  - '+.login.microsoft.com'
   - '+.msauth.net'
   - '+.msftauth.net'
   - '+.windows.net'
 
   # ==========================================
-  # 04. Bing / MSN / Copilot 搜索
+  # 04. Bing / 搜索
   # ==========================================
-  - '+.api.msn.com'
-  - '+.assets.msn.com'
+  - '+.www.bing.com'
+  - '+.r.bing.com'
+  - '+.sydney.bing.com'
+  - '+.edgeservices.bing.com'
   - '+.gateway.bingviz.microsoft.net'
   - '+.gateway.bingviz.microsoftapp.net'
-  - '+.r.bing.com'
-  - '+.services.bingapis.com'
   - '+.bingapis.com'
-  - '+.sydney.bing.com'
-  - '+.www.bing.com'
-  - '+.edgeservices.bing.com'
   - '+.bing-shopping.microsoft-falcon.io'
 
   # ==========================================
-  # 05. Microsoft 通用服务
+  # 05. 其他 Microsoft / 第三方服务
   # ==========================================
-  - '+.location.microsoft.com'
-  - '+.self.events.data.microsoft.com'
   - '+.in.appcenter.ms'
   - '+.api.microsoftapp.net'
 
@@ -63,8 +72,7 @@ payload:
   - '+.host.livekit.cloud'
   - '+.turn.livekit.cloud'
   - '+.chat.openai.com.cdn.cloudflare.net'
-  - '+.openai-api.arkoselabs.com'
-  - '+.client-api.arkoselabs.com'
+  - '+.arkoselabs.com'
   - '+.openaicomproductionae4b.blob.core.windows.net'
   - '+.production-openaicom-storage.azureedge.net'
   - '+.openaiapi-site.azureedge.net'
@@ -80,14 +88,9 @@ payload:
 
   # ==========================================
   # 08. GitHub Copilot / 实时通信
+  # （七条 webpubsub 主机合并为一条）
   # ==========================================
-  - '+.production-copilot-host-austriaeast.webpubsub.azure.com'
-  - '+.production-copilot-host-centralus-02.webpubsub.azure.com'
-  - '+.production-copilot-host-centralus.webpubsub.azure.com'
-  - '+.production-copilot-host-eastasia.webpubsub.azure.com'
-  - '+.production-copilot-host-westus.webpubsub.azure.com'
-  - '+.production-copilot-host-westus3.webpubsub.azure.com'
-  - '+.production-copilot-host.webpubsub.azure.com'
+  - '+.webpubsub.azure.com'
 
   # ==========================================
   # 09. GitHub Copilot / 代理与附件
@@ -95,7 +98,6 @@ payload:
   - '+.copilot-proxy.githubusercontent.com'
   - '+.copilot-telemetry-service.githubusercontent.com'
   - '+.copilot-workspace.githubnext.com'
-  - '+.copilotprodattachments.blob.core.windows.net'
   - '+.default.exp-tas.com'
   - '+.origin-tracker.githubusercontent.com'
 
